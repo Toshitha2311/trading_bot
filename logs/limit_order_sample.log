@@ -1,0 +1,8 @@
+2025-01-15 10:31:05 | INFO     | bot.logging_config | Logging initialised (level=INFO)
+2025-01-15 10:31:05 | INFO     | bot.client | BinanceClient initialised (base_url=https://testnet.binancefuture.com)
+2025-01-15 10:31:05 | INFO     | bot.orders | Limit order requested: SELL BTCUSDT qty=0.01 price=98000 tif=GTC
+2025-01-15 10:31:05 | INFO     | bot.client | Placing order: symbol=BTCUSDT side=SELL type=LIMIT qty=0.01 price=98000
+2025-01-15 10:31:06 | DEBUG    | bot.client | → POST /fapi/v1/order  params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.01', 'price': '98000', 'timeInForce': 'GTC', 'timestamp': 1736933465312, 'recvWindow': 5000, 'signature': '***'}
+2025-01-15 10:31:06 | DEBUG    | bot.client | ← POST /fapi/v1/order  status=200  body={"orderId":3851305772,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"testnet_def456","price":"98000","avgPrice":"0","origQty":"0.01","executedQty":"0","cumQty":"0","cumQuote":"0","timeInForce":"GTC","type":"LIMIT","reduceOnly":false,"closePosition":false,"side":"SELL","positionSide":"BOTH","stopPrice":"0","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","updateTime":1736933465502}
+2025-01-15 10:31:06 | INFO     | bot.client | Order placed: orderId=3851305772 status=NEW
+2025-01-15 10:31:06 | INFO     | __main__ | ✅ LIMIT SELL 0.01 BTCUSDT @ 98000 placed successfully (orderId=3851305772, status=NEW)

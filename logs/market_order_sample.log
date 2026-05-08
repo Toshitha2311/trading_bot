@@ -1,0 +1,8 @@
+2025-01-15 10:23:41 | INFO     | bot.logging_config | Logging initialised (level=INFO)
+2025-01-15 10:23:41 | INFO     | bot.client | BinanceClient initialised (base_url=https://testnet.binancefuture.com)
+2025-01-15 10:23:41 | INFO     | bot.orders | Market order requested: BUY BTCUSDT qty=0.01
+2025-01-15 10:23:41 | INFO     | bot.client | Placing order: symbol=BTCUSDT side=BUY type=MARKET qty=0.01 price=N/A
+2025-01-15 10:23:42 | DEBUG    | bot.client | → POST /fapi/v1/order  params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.01', 'timestamp': 1736933021842, 'recvWindow': 5000, 'signature': '***'}
+2025-01-15 10:23:42 | DEBUG    | bot.client | ← POST /fapi/v1/order  status=200  body={"orderId":3851290148,"symbol":"BTCUSDT","status":"FILLED","clientOrderId":"testnet_abc123","price":"0","avgPrice":"96412.50000","origQty":"0.01","executedQty":"0.01","cumQty":"0.01","cumQuote":"964.12500","timeInForce":"GTC","type":"MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","updateTime":1736933022101}
+2025-01-15 10:23:42 | INFO     | bot.client | Order placed: orderId=3851290148 status=FILLED
+2025-01-15 10:23:42 | INFO     | __main__ | ✅ MARKET BUY 0.01 BTCUSDT placed successfully (orderId=3851290148, status=FILLED, executedQty=0.01, avgPrice=96412.5)
